@@ -1,7 +1,6 @@
-# Secrets — never commit
+.gitignore
 .env
 
-# Runtime state: settings, trained profiles, diagnostics
 data/
 
 __pycache__/
@@ -12,5 +11,4 @@ build/
 dist/
 *.egg-info/
 
-# Claude Code session config
 .claude/
